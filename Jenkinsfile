@@ -3,6 +3,7 @@ pipeline {
     stages {
         stage('Complile and clean') {
             steps {
+                sh "echo fixing the bug"
                 sh "mvn clean compile"
             }
         }
