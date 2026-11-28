@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('Complile and clean') {
             steps {
-                sh "echo fixing the bug"
+                sh "echo This is my feature2 branch"
                 sh "mvn clean compile"
             }
         }
