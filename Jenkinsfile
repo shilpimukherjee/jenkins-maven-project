@@ -3,6 +3,7 @@ pipeline {
     stages {
         stage('Complile and clean') {
             steps {
+                sh "printenv"
                 sh "mvn clean compile"
             }
         }
