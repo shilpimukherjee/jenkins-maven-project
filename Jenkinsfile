@@ -10,6 +10,11 @@ pipeline {
             steps {
                 sh "mvn test"
             }
+              post { 
+                always { 
+                   junit allowEmptyResults: true, testResults: 'target/surfire-reports/*.xml 
+        }
+    }
         }
         stage('Package') {
             steps {
