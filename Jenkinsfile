@@ -12,7 +12,7 @@ pipeline {
             }
               post { 
                 always { 
-                   junit allowEmptyResults: true, testResults: 'target/surfire-reports/*.xml 
+                   junit allowEmptyResults: true, testResults: 'target/surfire-reports/*.xml' 
         }
     }
         }
