@@ -52,12 +52,6 @@ pipeline {
             }
         }		
 		
-        stage('Docker deploy'){
-            steps {
-                sh 'docker run -itd -p 8081:8080 shilpidoc/springboot:0.0.3'
-            }
-        }		
-		
         stage('archiving') {
             steps {
                 archiveArtifacts "**/target/*.jar"
