@@ -54,7 +54,7 @@ pipeline {
 		
         stage('Docker deploy'){
             steps {
-                sh 'docker run -itd -p 8081:8080 shilpidoc/docker_jenkins_pipeline:0.0.5'
+                sh 'docker run -itd -p 8081:8080 shilpidoc/springboot:0.0.3'
             }
         }		
 		
