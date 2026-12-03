@@ -43,7 +43,8 @@ pipeline {
 				    {
 					sh "docker login -u ${env.dockerHubUser} -p ${env.dockerHubPass}"
                     }                
-        }	
+        }
+	}		
 
         stage('Docker Push'){
             steps {
